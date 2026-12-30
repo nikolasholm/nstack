@@ -19,7 +19,7 @@ Search first. If an issue already covers this need, add a comment to it instead 
 - **The need.** What is wrong or missing, who runs into it, and why it matters now. This is most of the ticket.
 - **What saves them digging.** Where it shows up, how to reproduce it, the error text, a link, what has already been ruled out. Point at the area of the code if you know it, and say which parts you checked and which are guesses.
 - **A direction, if there is one.** One or two sentences, worded as a suggestion they are free to drop. Leave it out when there is no real idea behind it.
-- **Constraints**, only real ones: a deadline, something that must not break.
+- **Constraints**, only real ones, such as something that must not break. Never a deadline.
 
 ## What stays out
 
@@ -33,7 +33,7 @@ Plain prose in the user's voice, as a note to a colleague. A few short paragraph
 
 If the need itself is unclear from the request and the conversation, ask one question instead of padding.
 
-Fields: the team named in the request, otherwise the one this project's issues go to; ask only if that is a toss-up. Set assignee, priority, labels, project and due date when the user stated them and leave the rest empty. No estimate.
+Fields: the team named in the request, otherwise the one this project's issues go to; ask only if that is a toss-up. Set assignee, priority, labels and project when the user stated them and leave the rest empty. No estimate and no due date.
 
 ## Example
 
