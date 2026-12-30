@@ -1,7 +1,8 @@
 #!/bin/sh
 set -eu
 
-repo=$(cd "$(dirname "$0")" && pwd)
+# -P: when run as ~/.nstack/install.sh, the real path, or ~/.nstack would be linked to itself.
+repo=$(cd "$(dirname "$0")" && pwd -P)
 home=$HOME/.nstack
 pointer="Read and follow ~/.nstack/skills/nstack/SKILL.md before starting any task."
 

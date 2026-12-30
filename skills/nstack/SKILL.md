@@ -59,6 +59,7 @@ Personal defaults. Communication and Execution apply to every task, including sl
 | `/write` | Text for other people: email, Slack, documents. No dashes, no AI tells |
 | `/dude` | Cut the last message down to the point and the next action |
 | `/second` | Blind second answer from another vendor's model, compared with the first |
+| `/sharpen` | Turn a correction from this chat into a change to the skill that missed it |
 
 ## Growing nstack
 
