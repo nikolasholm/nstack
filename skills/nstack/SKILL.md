@@ -61,6 +61,7 @@ Personal defaults. Communication and Execution apply to every task, including sl
 | `/memo` | One-page memo or report for owners and management, as HTML with a PDF |
 | `/write` | Text for other people: email, Slack, documents. No dashes, no AI tells |
 | `/reply` | Answer to a Slack thread or message someone sent, with the facts checked first |
+| `/work` | Unanswered Slack and Gmail from the last week: what needs you, each next step left as a draft |
 | `/think` | Sparring on a judgment call or a plan: verdict, strongest objection, what would change it |
 | `/recall` | What earlier chats on this machine discussed and decided |
 | `/dude` | Cut the last message down to the point and the next action |

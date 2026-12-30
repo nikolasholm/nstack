@@ -34,6 +34,7 @@ To update, run `git pull` and then `./install.sh` again. Cursor reads a copy of 
 | `/memo` | One-page memo or report for owners and management |
 | `/write` | Text for other people: email, Slack, documents |
 | `/reply` | Answer to a Slack thread or message, with the facts checked |
+| `/work` | Unanswered Slack and Gmail: what needs you, each next step left as a draft |
 | `/data` | A number or a list from live data, or a check of a claim |
 | `/think` | Sparring on a judgment call or a plan |
 | `/recall` | What earlier chats decided |
