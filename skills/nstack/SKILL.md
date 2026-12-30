@@ -58,7 +58,10 @@ Personal defaults. Communication and Execution apply to every task, including sl
 | `/slides` | Presentation slides readable on a video call |
 | `/write` | Text for other people: email, Slack, documents. No dashes, no AI tells |
 | `/dude` | Cut the last message down to the point and the next action |
+| `/second` | Blind second answer from another vendor's model, compared with the first |
 
 ## Growing nstack
 
 The source lives at `~/.nstack`. When the user corrects the same kind of thing a second time and the correction is a general preference rather than project-specific, propose a one-line addition to the relevant skill there. Add scripts to `~/.nstack/tools/` only when an instruction has proven unreliable.
+
+After changing this file, run `~/.nstack/install.sh`. Cursor reads a copy of it.

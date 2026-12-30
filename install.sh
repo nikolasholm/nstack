@@ -32,6 +32,12 @@ done
 always_on "$HOME/.claude/CLAUDE.md" "@~/.nstack/skills/nstack/SKILL.md"
 always_on "$HOME/.codex/AGENTS.md" "$pointer"
 
+# Cursor does not inline a file that a rule points to, so the rule holds the text itself.
+rule=$HOME/.cursor/rules/nstack.mdc
+mkdir -p "$(dirname "$rule")"
+{
+  printf -- '---\ndescription: nstack default working mode\nalwaysApply: true\n---\n'
+  awk 'f >= 2; /^---$/ { f++ }' "$repo/skills/nstack/SKILL.md"
+} > "$rule"
+
 echo "nstack installed from $repo"
-echo "Cursor has no global rules file. Add this under Settings > Rules > User Rules:"
-echo "  $pointer"
