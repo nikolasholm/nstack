@@ -52,11 +52,16 @@ Personal defaults. Communication and Execution apply to every task, including sl
 | `/design` | Visual language, components and UI patterns |
 | `/review` | Bugs, database schema, unnecessary complexity, architectural problems |
 | `/security` | Supabase security: quick check, or `/security full` for the full analysis |
+| `/update` | Which package updates and advisories matter, what breaks, what to leave. `/update apply` installs the safe ones |
 | `/ship` | Verify, clean up and deploy |
 | `/linear` | Ticket for another developer: the need, not the steps |
 | `/weekly` | Weekly status for owners and management, from git, Linear and Slack |
 | `/slides` | Presentation slides readable on a video call |
+| `/memo` | One-page memo or report for owners and management, as HTML with a PDF |
 | `/write` | Text for other people: email, Slack, documents. No dashes, no AI tells |
+| `/reply` | Answer to a Slack thread or message someone sent, with the facts checked first |
+| `/think` | Sparring on a judgment call or a plan: verdict, strongest objection, what would change it |
+| `/recall` | What earlier chats on this machine discussed and decided |
 | `/dude` | Cut the last message down to the point and the next action |
 | `/second` | Blind second answer from another vendor's model, compared with the first |
 | `/sharpen` | Turn a correction from this chat into a change to the skill that missed it |

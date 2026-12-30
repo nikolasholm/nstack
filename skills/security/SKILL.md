@@ -77,7 +77,7 @@ If a Supabase MCP is connected, read the live grants, tables and policies from t
   ```
 
   The fix is always to rotate the key. Deleting it or rewriting history does not un-leak it.
-- Vulnerable packages. Run the package manager's audit for production dependencies (`npm audit --omit=dev` or equivalent). Report high and critical only, with the fixing version. An advisory means the package is affected, not that the app is exploitable.
+- Vulnerable packages. Follow the Advisories section of `/update`. Report only the ones that affect the app, with the fixing version.
 
 Report:
 
