@@ -14,15 +14,18 @@ Search first. If an issue already covers this need, add a comment to it instead 
 
 ## What goes in
 
-- **Title.** The need or the problem in plain words, not the change to make. "Invoices go out with the wrong VAT for Swedish customers", not "Update `calcVat()` to use the country table".
+- **Title.** The need or the problem in plain words, or what to build when the user has already decided that. Never the code change. "Invoices go out with the wrong VAT for Swedish customers", not "Update `calcVat()` to use the country table".
+- **What is decided.** When the user has settled what to build, open with it in one or two sentences, in the words they used in the chat. They must recognise their own plan at a glance. The need follows as the reason, and how to build it still stays with the developer.
 - **The need.** What is wrong or missing, who runs into it, and why it matters now. This is most of the ticket.
 - **What saves them digging.** Where it shows up, how to reproduce it, the error text, a link, what has already been ruled out. Point at the area of the code if you know it, and say which parts you checked and which are guesses.
 - **A direction, if there is one.** One or two sentences, worded as a suggestion they are free to drop. Leave it out when there is no real idea behind it.
-- **Constraints**, only real ones: a deadline, something that must not break, a decision already made.
+- **Constraints**, only real ones: a deadline, something that must not break.
 
 ## What stays out
 
 Step-by-step plans, lists of files to change, acceptance-criteria checklists, code for the fix, and anything else the developer would decide for themselves. After a long session you will know far more than belongs in the ticket; keep what would cost them time to rediscover and drop the rest.
+
+The ticket stands on its own. Leave out anything the reader cannot open or get without coming back to the user: a link to a private chat, work that only exists on the user's machine, "ask me". Write what they need from it into the ticket instead.
 
 ## Form
 
