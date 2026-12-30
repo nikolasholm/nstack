@@ -48,16 +48,23 @@ One next step per thread:
 
 If none of these fits, such as a call that has to happen, say what it needs in one line and prepare nothing.
 
-Never draft twice. Where a draft already sits on a thread, or Slack refuses one because the channel already holds a draft, leave what is there and put your text in the report under the link.
+Never draft twice. Where a draft already sits on a thread, or Slack refuses one because the channel already holds a draft, leave what is there and say so in the entry.
 
 ## Report
 
-Open with how many threads need the user. Then one entry per thread, the most pressing first:
+The user judges each draft in the chat, and the card that saves a draft shows only the channel and the text. So everything needed to judge it is written in the chat, right above its card.
 
-- who it is from and what they need, in one line
-- what was prepared, in one line
-- the link to the thread where the draft sits
+Finish all the reading and checking first. Then open with how many threads need the user, and take them one at a time, the most pressing first: write the entry, save its draft, go to the next. Never save several drafts in one go, or the cards land in a pile with nothing around them.
 
-Below that, what can wait, one line each with its link. Then how many threads were left out as nothing to do, as a number. List them only when asked.
+A numbered entry holds:
+
+- who it is from, as a link that opens that message itself and not just the channel
+- what they asked, quoted in their own words and cut down to the ask
+- what was checked and what it showed, in one line
+- what was prepared, in full: the draft, the ticket text, the plan or the recommendation
+
+In Slack the link is the message's permalink, as the search returns it: `https://<workspace>.slack.com/archives/<channel id>/p<timestamp without the dot>`, with `?thread_ts=<parent timestamp>&cid=<channel id>` added for a reply in a thread. In Gmail it is the link to the thread.
+
+After the last entry, what can wait, one line each with its link. Then how many threads were left out as nothing to do, as a number. List them only when asked.
 
 Last, anything that could not be read or checked. If nothing needs the user, say that in one line and go straight to what can wait.
