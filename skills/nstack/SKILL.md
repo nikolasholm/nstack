@@ -53,6 +53,7 @@ Personal defaults. Communication and Execution apply to every task, including sl
 | `/review` | Bugs, database schema, unnecessary complexity, architectural problems |
 | `/security` | Supabase security: quick check, or `/security full` for the full analysis |
 | `/update` | Which package updates and advisories matter, what breaks, what to leave. `/update apply` installs the safe ones |
+| `/test` | Click a feature through in the local browser and leave the view open |
 | `/ship` | Verify, clean up and deploy |
 | `/linear` | Ticket for another developer: the need, not the steps |
 | `/weekly` | Weekly status for owners and management, from git, Linear and Slack |

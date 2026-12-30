@@ -25,6 +25,7 @@ To update, run `git pull` and then `./install.sh` again. Cursor reads a copy of 
 | `/review` | Bugs, database schema, unnecessary complexity, architectural problems |
 | `/security` | Supabase security: quick check, or `/security full` for the full analysis |
 | `/update` | Which package updates and advisories matter, and what breaks |
+| `/test` | Click a feature through in the local browser and leave the view open |
 | `/ship` | Verify, clean up and deploy |
 | `/logs` | What broke in production and who is probing the app |
 | `/linear` | Ticket for another developer: the need, not the steps |
