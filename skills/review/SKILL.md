@@ -8,6 +8,8 @@ disable-model-invocation: true
 
 Default scope: the current branch against its base, plus uncommitted changes. Read-only unless asked to fix.
 
+When this chat wrote the change, hand the review to a fresh subagent, because the author agrees with its own reasoning. Give it the scope, what the change is meant to do and this skill, and nothing that was worked out here. If there are no subagents, review it yourself and say that the author reviewed its own work.
+
 Look for, in this order:
 
 1. **Bugs.** Wrong behaviour, real cases left unhandled, races, broken callers. Read the callers and the code around the change, not just the diff.
