@@ -28,7 +28,7 @@ To update, run `git pull` and then `./install.sh` again. Cursor reads a copy of 
 | `/test` | Click a feature through in the local browser and leave the view open |
 | `/ship` | Verify, clean up and deploy |
 | `/logs` | What broke in production and who is probing the app |
-| `/linear` | Ticket for another developer: the need, not the steps |
+| `/linear` | Ticket for the team, a named person or `me`: the need, not the steps. `/linear auto` writes a detailed one for a coding agent |
 | `/weekly` | Weekly status for owners and management, from git, Linear and Slack |
 | `/slides` | Presentation slide style |
 | `/memo` | One-page memo or report for owners and management |

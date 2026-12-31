@@ -55,7 +55,7 @@ Personal defaults. Communication and Execution apply to every task, including sl
 | `/update` | Which package updates and advisories matter, what breaks, what to leave. `/update apply` installs the safe ones |
 | `/test` | Click a feature through in the local browser and leave the view open |
 | `/ship` | Verify, clean up and deploy |
-| `/linear` | Ticket for another developer: the need, not the steps |
+| `/linear` | Ticket for the team, a named person or `me`: the need, not the steps. `/linear auto` writes a detailed one for a coding agent |
 | `/weekly` | Weekly status for owners and management, from git, Linear and Slack |
 | `/slides` | Presentation slides readable on a video call |
 | `/memo` | One-page memo or report for owners and management, as HTML with a PDF |
